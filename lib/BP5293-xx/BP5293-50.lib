@@ -1,0 +1,26 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model BP5293-50
+#/356003/209261/2.50/3/3/Power Supply
+DEF BP5293-50 PS 0 30 Y Y 1 F N
+F0 "PS" 750 300 50 H V L CNN
+F1 "BP5293-50" 750 200 50 H V L CNN
+F2 "TO254P570X1700X1780-3P" 750 100 50 H I L CNN
+F3 "https://componentsearchengine.com/Datasheets/1/BP5293-50.pdf" 750 0 50 H I L CNN
+F4 "Switching Voltage Regulators 1ch DC/DC Buck Conv 5V Typ Output Volt" 750 -100 50 H I L CNN "Description"
+F5 "5.7" 750 -200 50 H I L CNN "Height"
+F6 "ROHM Semiconductor" 750 -300 50 H I L CNN "Manufacturer_Name"
+F7 "BP5293-50" 750 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "755-BP5293-50" 750 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/BP5293-50?qs=qNnCIBFEAwE%252B35FXtIeyRA%3D%3D" 750 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "" 750 -700 50 H I L CNN "Arrow Part Number"
+F11 "" 750 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X VIN 1 0 0 200 R 50 50 0 0 P
+X GND 2 0 -100 200 R 50 50 0 0 P
+X VOUT 3 0 -200 200 R 50 50 0 0 P
+P 5 0 1 6 200 100 700 100 700 -300 200 -300 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

@@ -1,5 +1,5 @@
 (fp_lib_table
 	(version 7)
-	(lib (name "Seeed") (type "KiCad") (uri "/home/horimoto/work/KiCAD_lib/OPL_Kicad_Library/Seeed Studio XIAO Series Library") (options "") (descr ""))
-	(lib (name "XIAO1") (type "KiCad") (uri "${KICAD_PROOT}/Seeeduino_XIAO.pretty") (options "") (descr ""))
+	(lib (name "PRIVATE_SEEED") (type "KiCad") (uri "${KICAD_PROOT}/XIAO.pretty") (options "") (descr ""))
+	(lib (name "PRIVATE_ROHM") (type "KiCad") (uri "${KICAD_PROOT}/BP5293-xx") (options "") (descr ""))
 )

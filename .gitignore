@@ -1,2 +1,39 @@
+# KiCad 9/10 ローカル履歴（内部に別Gitリポジトリを持つため必須）
+.history/
+
+# KiCad 6以降のアーカイブバックアップ
+*-backups/
+
+# ローカル環境固有のプロジェクト設定（ウィンドウ位置や表示状態など）
+*.kicad_prl
+
+# 一時ファイル・ロックファイル・旧バックアップ
+~*.lck
+*.lck
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+*-bak*
+*~
+~*
+_autosave-*
+\#auto_saved_files\#
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+*-save.kicad_sch
+fp-info-cache
+
+# ネットリスト・オートルータ・出力レポート類（再生成できるもの）
+*.net
+*.dsn
+*.ses
+*.erc
+*.drc
+*.rpt
+
+
 Q970-backups/*
 *.bak
