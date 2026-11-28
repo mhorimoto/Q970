@@ -1,39 +1,46 @@
-# KiCad 9/10 $B%m!<%+%kMzNr!JFbIt$KJL(BGit$B%j%]%8%H%j$r;}$D$?$aI,?\!K(B
-.history/
+# ==========================================
+# KiCad 8 / 9 / 10 共通除外設定（3階層対応）
+# ==========================================
 
-# KiCad 6$B0J9_$N%"!<%+%$%V%P%C%/%"%C%W(B
-*-backups/
-
-# $B%m!<%+%k4D6-8GM-$N%W%m%8%'%/%H@_Dj!J%&%#%s%I%&0LCV$dI=<(>uBV$J$I!K(B
+# プロジェクト別ローカル環境・UI状態（ウィンドウ位置・表示レイヤー等）
 *.kicad_prl
 
-# $B0l;~%U%!%$%k!&%m%C%/%U%!%$%k!&5l%P%C%/%"%C%W(B
-~*.lck
-*.lck
+# 自動バックアップディレクトリ・ファイル（Q970-backups/, cpu/Q970_cpu-backups/ 等）
+*-backups/
 *.bak
 *.bck
+*.000
+*.sch-bak
 *.kicad_pcb-bak
-*.kicad_sch-bak
-*-bak
-*-bak*
-*~
-~*
+
+# ロックファイル（~Q970.kicad_pro.lck, _autosave-* 等）
+~*.lck
+*.lck
 _autosave-*
-\#auto_saved_files\#
-*.tmp
-*-save.pro
-*-save.kicad_pcb
-*-save.kicad_sch
-fp-info-cache
 
-# $B%M%C%H%j%9%H!&%*!<%H%k!<%?!&=PNO%l%]!<%HN`!J:F@8@.$G$-$k$b$N!K(B
+# ネットリスト・ERC/DRCレポート・一時出力ファイル
 *.net
-*.dsn
-*.ses
 *.erc
-*.drc
 *.rpt
+*-erc.txt
+*-drc.txt
+*.xml
+*.csv
+*.pos
+*.drl
 
+# ガーバー出力ディレクトリ（製造用リリース物としてタグ管理したい場合以外は除外）
+gerber/
+gerbers/
+fabrication/
 
-Q970-backups/*
-*.bak
+# OS・エディタ一時ファイル（Ubuntu / vi / Emacs）
+*~
+.*.swp
+.*.swo
+\#*\#
+.#*
+.DS_Store
+Thumbs.db
+.history/
+

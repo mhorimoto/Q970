@@ -257,7 +257,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.01"
+      "sch_revision": ""
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -679,13 +679,21 @@
         "uuid": "da985398-292d-4d7a-88da-1bbb7aaf1e6b"
       }
     ],
-    "used_designators": "#PWR5-10,C1-2,J1-2,J4-5,R1,U1-4",
+    "used_designators": "#PWR5-10,C1-5,D1-2,FB1,J1-7,M1,PS1,R1,U1-4",
     "variants": []
   },
   "sheets": [
     [
       "da985398-292d-4d7a-88da-1bbb7aaf1e6b",
       "Q970"
+    ],
+    [
+      "2a8cce5a-a238-421b-83c2-4d9371d8f522",
+      "CPU_Board"
+    ],
+    [
+      "877e2f23-0293-4b76-9ad7-c9efb004a623",
+      "Sensor_Board"
     ]
   ],
   "text_variables": {},
