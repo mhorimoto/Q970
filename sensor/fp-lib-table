@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "PRIVATE_SEEED") (type "KiCad") (uri "${KICAD_PROOT}/XIAO.pretty") (options "") (descr ""))
 	(lib (name "PRIVATE_ROHM") (type "KiCad") (uri "${KICAD_PROOT}/BP5293-xx") (options "") (descr ""))
+	(lib (name "PRIVATE_HAMAMATSU") (type "KiCad") (uri "${KICAD_PROOT}/Hamamatsu.pretty") (options "") (descr ""))
 )
