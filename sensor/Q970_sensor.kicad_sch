@@ -5,9 +5,9 @@
 	(uuid "4d5a2120-95ab-49d7-8b5d-769b140d84ca")
 	(paper "A4")
 	(title_block
-		(title "MIZOGAMI-1 PHOTO Sensor ")
-		(date "2026-11-30")
-		(rev "0.0.1")
+		(title "YOCATEMPO PPFD UNIT")
+		(date "2026-12-01")
+		(rev "0.0.2")
 		(company "YS Lab")
 	)
 	(lib_symbols
@@ -1456,7 +1456,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "24e09142-2ece-4d71-b566-d9a112232952")
-		(property "Reference" "J8"
+		(property "Reference" "J1"
 			(at 156.21 73.9139 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1529,7 +1529,7 @@
 			)
 			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/877e2f23-0293-4b76-9ad7-c9efb004a623"
-					(reference "J8")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -1546,7 +1546,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4168f0e1-b3c7-45b8-9040-54156fc08866")
-		(property "Reference" "D3"
+		(property "Reference" "D1"
 			(at 82.296 80.264 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1616,7 +1616,7 @@
 			)
 			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/877e2f23-0293-4b76-9ad7-c9efb004a623"
-					(reference "D3")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -1633,7 +1633,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "552caf39-927f-4de7-adec-d66309cf1109")
-		(property "Reference" "R2"
+		(property "Reference" "R1"
 			(at 112.268 96.266 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1701,7 +1701,7 @@
 			)
 			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/877e2f23-0293-4b76-9ad7-c9efb004a623"
-					(reference "R2")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -1718,7 +1718,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "755e2f63-8363-4ea8-b10c-5f17e198da41")
-		(property "Reference" "U4"
+		(property "Reference" "U1"
 			(at 116.84 75.184 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1795,7 +1795,7 @@
 			)
 			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/877e2f23-0293-4b76-9ad7-c9efb004a623"
-					(reference "U4")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -1812,7 +1812,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9f610e9-aaf9-43ad-bc4c-b67c779ae52b")
-		(property "Reference" "C8"
+		(property "Reference" "C1"
 			(at 96.012 67.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1882,7 +1882,7 @@
 			)
 			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/877e2f23-0293-4b76-9ad7-c9efb004a623"
-					(reference "C8")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -1900,7 +1900,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bb71be09-3d02-45bc-9a34-015c296bb3be")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR014"
 			(at 99.314 78.232 0)
 			(hide yes)
 			(show_name no)
@@ -1966,7 +1966,7 @@
 			)
 			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/877e2f23-0293-4b76-9ad7-c9efb004a623"
-					(reference "#PWR018")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -2068,7 +2068,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca045f05-f2bd-40ca-942b-769e815e97ff")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR017"
 			(at 145.034 73.152 0)
 			(hide yes)
 			(show_name no)
@@ -2134,7 +2134,7 @@
 			)
 			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/877e2f23-0293-4b76-9ad7-c9efb004a623"
-					(reference "#PWR014")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -2236,7 +2236,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4e29517-53ba-48dd-9f64-e4b8ddc3440f")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR018"
 			(at 145.034 88.392 0)
 			(hide yes)
 			(show_name no)
@@ -2302,7 +2302,7 @@
 			)
 			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/877e2f23-0293-4b76-9ad7-c9efb004a623"
-					(reference "#PWR013")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -2319,7 +2319,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fabdc0bd-e2cf-45ed-b04c-601c7cb4a22d")
-		(property "Reference" "C6"
+		(property "Reference" "C2"
 			(at 113.03 101.854 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2387,7 +2387,7 @@
 			)
 			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/877e2f23-0293-4b76-9ad7-c9efb004a623"
-					(reference "C6")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -2404,7 +2404,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fbb2b746-20ce-4503-a6b7-f1b7cc328bee")
-		(property "Reference" "R3"
+		(property "Reference" "R2"
 			(at 135.89 72.898 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2474,7 +2474,7 @@
 			)
 			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/877e2f23-0293-4b76-9ad7-c9efb004a623"
-					(reference "R3")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -2492,7 +2492,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fce5edc5-ff65-4ddf-a92a-3f4bb1773e48")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR013"
 			(at 85.344 96.012 0)
 			(hide yes)
 			(show_name no)
@@ -2558,7 +2558,7 @@
 			)
 			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/877e2f23-0293-4b76-9ad7-c9efb004a623"
-					(reference "#PWR017")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)

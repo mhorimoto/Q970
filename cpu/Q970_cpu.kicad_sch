@@ -5,9 +5,9 @@
 	(uuid "da985398-292d-4d7a-88da-1bbb7aaf1e6b")
 	(paper "A4")
 	(title_block
-		(title "MIZOGAMI-1")
-		(date "2026-11-30")
-		(rev "0.0.2")
+		(title "YOCATEMPO CPU")
+		(date "2026-12-01")
+		(rev "0.0.3")
 		(company "YS Lab")
 	)
 	(lib_symbols

@@ -4,17 +4,131 @@
 	(generator_version "10.0")
 	(uuid "4d5a2120-95ab-49d7-8b5d-769b140d84ca")
 	(paper "A4")
+	(title_block
+		(title "YOCATEMPO")
+		(date "2026-12-01")
+		(rev "0.01")
+		(company "YS Lab")
+	)
 	(lib_symbols)
+	(rectangle
+		(start 64.135 74.93)
+		(end 76.835 83.185)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 194 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 0 0 0.368627451)
+		)
+		(uuid "05315901-e1f8-41d9-91bc-436d99c855ce")
+	)
+	(rectangle
+		(start 140.335 35.56)
+		(end 165.1 53.34)
+		(stroke
+			(width 0.762)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "288c1614-d4ee-4829-8438-565ebf666942")
+	)
+	(text "WiFi Wave"
+		(exclude_from_sim no)
+		(at 130.175 70.485 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "5d727078-ae76-4784-8716-f12f0a182249")
+	)
+	(text "AC Adapter\n12V/1A"
+		(exclude_from_sim no)
+		(at 70.485 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9896964d-c168-44c9-84b0-1eacea7d41ae")
+	)
+	(text "WiFi\nRECV"
+		(exclude_from_sim no)
+		(at 153.035 44.45 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "b0703b9d-a927-4cd6-a3bf-ee9344736ab1")
+	)
+	(text "3芯シールドケーブル"
+		(exclude_from_sim no)
+		(at 155.575 90.805 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "f25014eb-203a-4caf-b286-afcf03369499")
+	)
+	(polyline
+		(pts
+			(xy 71.12 93.98) (xy 105.41 93.98)
+		)
+		(stroke
+			(width 1.27)
+			(type solid)
+			(color 194 0 0 1)
+		)
+		(uuid "04b5ccdb-5494-4acf-9e69-024bebb8f9e8")
+	)
+	(polyline
+		(pts
+			(xy 135.255 93.345) (xy 177.165 93.345)
+		)
+		(stroke
+			(width 1.905)
+			(type solid)
+			(color 132 132 132 1)
+		)
+		(uuid "13bbe48f-a000-402d-95b4-79a5d56295f6")
+	)
+	(polyline
+		(pts
+			(xy 125.095 81.915) (xy 149.86 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f0de142-d568-4a11-8ed8-cd569fd65ecd")
+	)
+	(polyline
+		(pts
+			(xy 71.12 83.185) (xy 71.12 93.98)
+		)
+		(stroke
+			(width 1.27)
+			(type solid)
+			(color 194 0 0 1)
+		)
+		(uuid "aa02c0af-3ed7-4b49-8ee6-5a4519ddf24f")
+	)
 	(sheet
-		(at 74.295 46.482)
-		(size 26.67 16.51)
+		(at 105.41 86.614)
+		(size 29.845 20.066)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
-			(width 0.1524)
+			(width 0.762)
 			(type solid)
 		)
 		(fill
@@ -22,18 +136,18 @@
 		)
 		(uuid "2a8cce5a-a238-421b-83c2-4d9371d8f522")
 		(property "Sheetname" "CPU_Board"
-			(at 74.295 45.7704 0)
+			(at 110.49 98.425 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 2.54 2.54)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "cpu/Q970_cpu.kicad_sch"
-			(at 74.295 63.5766 0)
+			(at 105.41 107.2646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52,15 +166,14 @@
 		)
 	)
 	(sheet
-		(at 153.67 45.974)
+		(at 177.165 86.614)
 		(size 29.21 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
-			(width 0.1524)
+			(width 0.762)
 			(type solid)
 		)
 		(fill
@@ -68,18 +181,18 @@
 		)
 		(uuid "877e2f23-0293-4b76-9ad7-c9efb004a623")
 		(property "Sheetname" "Sensor_Board"
-			(at 153.67 45.2624 0)
+			(at 179.07 98.425 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 2.54 2.54)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "sensor/Q970_sensor.kicad_sch"
-			(at 153.67 66.8786 0)
+			(at 177.165 107.5186 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
