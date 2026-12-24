@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "YOCATEMPO")
-		(date "2026-12-01")
-		(rev "0.01")
+		(date "2026-12-24")
+		(rev "1.00")
 		(company "YS Lab")
 	)
 	(lib_symbols)

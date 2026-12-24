@@ -6,9 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "YOCATEMPO CPU")
-		(date "2026-12-02")
-		(rev "0.0.3")
+		(date "2026-12-24")
+		(rev "1.00")
 		(company "YS Lab")
+		(comment 1 "Append SQW")
 	)
 	(lib_symbols
 		(symbol "Connector:Barrel_Jack_Switch"
@@ -997,7 +998,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x04"
+		(symbol "Connector_Generic:Conn_01x05"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1008,7 +1009,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 5.08 0)
+				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1017,7 +1018,7 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x04"
+			(property "Value" "Conn_01x05"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1049,7 +1050,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1082,9 +1083,9 @@
 					)
 				)
 			)
-			(symbol "Conn_01x04_1_1"
+			(symbol "Conn_01x05_1_1"
 				(rectangle
-					(start -1.27 3.81)
+					(start -1.27 6.35)
 					(end 1.27 -6.35)
 					(stroke
 						(width 0.254)
@@ -1092,6 +1093,17 @@
 					)
 					(fill
 						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(rectangle
@@ -1139,7 +1151,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 2.54 0)
+					(at -5.08 5.08 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -1157,7 +1169,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -1175,7 +1187,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -1193,7 +1205,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -5.08 0)
+					(at -5.08 -2.54 0)
 					(length 3.81)
 					(name "Pin_4"
 						(effects
@@ -1203,6 +1215,24 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3733,10 +3763,6 @@
 		(uuid "bd187f18-1a68-4085-8ce0-a9f925a6693a")
 	)
 	(no_connect
-		(at 83.82 134.62)
-		(uuid "dfb69eea-3750-45b5-8fae-6863144f8992")
-	)
-	(no_connect
 		(at 110.49 110.49)
 		(uuid "e8a8749e-be9c-4745-884d-5f04ffb55aea")
 	)
@@ -3842,7 +3868,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 170.18) (xy 45.72 170.18)
+			(xy 76.2 167.64) (xy 45.72 167.64)
 		)
 		(stroke
 			(width 0)
@@ -3912,7 +3938,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 138.43) (xy 67.31 138.43)
+			(xy 83.82 138.43) (xy 76.2 138.43)
 		)
 		(stroke
 			(width 0)
@@ -4052,7 +4078,7 @@
 	)
 	(wire
 		(pts
-			(xy 145.796 130.81) (xy 145.796 126.746)
+			(xy 146.05 130.81) (xy 146.05 102.235)
 		)
 		(stroke
 			(width 0)
@@ -4062,7 +4088,7 @@
 	)
 	(wire
 		(pts
-			(xy 70.485 167.64) (xy 45.72 167.64)
+			(xy 78.74 165.1) (xy 45.72 165.1)
 		)
 		(stroke
 			(width 0)
@@ -4202,7 +4228,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 142.24) (xy 70.485 142.24)
+			(xy 83.82 142.24) (xy 78.74 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4249,6 +4275,16 @@
 			(type default)
 		)
 		(uuid "691ed6b9-4b4f-4155-bd84-71c7b96f2fc1")
+	)
+	(wire
+		(pts
+			(xy 73.66 134.62) (xy 73.66 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b49c284-d6e7-4466-aee9-79cc003d8fbc")
 	)
 	(wire
 		(pts
@@ -4462,6 +4498,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 134.62) (xy 73.66 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3e2999d-8ef6-4ca4-9ca4-89fe751abbea")
+	)
+	(wire
+		(pts
 			(xy 231.648 127.762) (xy 221.234 127.762)
 		)
 		(stroke
@@ -4522,7 +4568,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 138.43) (xy 67.31 170.18)
+			(xy 76.2 138.43) (xy 76.2 167.64)
 		)
 		(stroke
 			(width 0)
@@ -4549,6 +4595,16 @@
 			(type default)
 		)
 		(uuid "b26a19c7-cbc7-4173-887b-ff3e47bf38aa")
+	)
+	(wire
+		(pts
+			(xy 73.66 170.18) (xy 45.72 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b31489b4-e802-49c0-95ff-b49e55d90136")
 	)
 	(wire
 		(pts
@@ -4742,7 +4798,7 @@
 	)
 	(wire
 		(pts
-			(xy 47.625 124.46) (xy 47.625 119.38)
+			(xy 47.625 124.46) (xy 47.625 102.235)
 		)
 		(stroke
 			(width 0)
@@ -4752,7 +4808,7 @@
 	)
 	(wire
 		(pts
-			(xy 145.796 130.81) (xy 127 130.81)
+			(xy 146.05 130.81) (xy 127 130.81)
 		)
 		(stroke
 			(width 0)
@@ -4782,7 +4838,7 @@
 	)
 	(wire
 		(pts
-			(xy 70.485 142.24) (xy 70.485 167.64)
+			(xy 78.74 142.24) (xy 78.74 165.1)
 		)
 		(stroke
 			(width 0)
@@ -4820,8 +4876,18 @@
 		)
 		(uuid "ff03e0e0-0ccf-4928-8211-a63a93d1cc0f")
 	)
+	(label "D3{slash}SQW"
+		(at 54.61 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f873039-9389-409e-b4e0-3a60c1d368ba")
+	)
 	(label "D5{slash}SCL"
-		(at 54.61 167.64 0)
+		(at 54.61 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4841,7 +4907,7 @@
 		(uuid "c2322438-5a69-4486-91a6-77a6c0b115b1")
 	)
 	(label "D4{slash}SDA"
-		(at 54.61 170.18 0)
+		(at 54.61 167.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4992,8 +5058,12 @@
 			(uuid "6bae260c-75d2-453d-b135-d7f0f7c62edb")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "U1")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "U1")
 					(unit 1)
 				)
@@ -5070,8 +5140,12 @@
 			(uuid "910d0709-5071-42cc-9f4a-15aa00439a80")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "#PWR07")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "#PWR07")
 					(unit 1)
 				)
@@ -5152,8 +5226,12 @@
 			(uuid "647fa4a2-4842-4d5a-98ba-e7bc71ebbde5")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "C2")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "C2")
 					(unit 1)
 				)
@@ -5235,8 +5313,12 @@
 			(uuid "d9f7ed37-2b18-4296-875e-2c971fb4a61d")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "J4")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "J4")
 					(unit 1)
 				)
@@ -5317,8 +5399,12 @@
 			(uuid "949a1e17-b344-4c4b-81a2-93a82ab8ab10")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "C3")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "C3")
 					(unit 1)
 				)
@@ -5399,8 +5485,12 @@
 			(uuid "911f165e-9608-4eb7-ab0c-7eb1ba8b82ec")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "M1")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "M1")
 					(unit 1)
 				)
@@ -5477,8 +5567,12 @@
 			(uuid "4e1d6962-c9a4-4a72-95c5-e78725b6ab7d")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "#PWR05")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "#PWR05")
 					(unit 1)
 				)
@@ -5555,8 +5649,12 @@
 			(uuid "77e634d2-255a-4e77-8b64-f5e6d5a8261c")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "#PWR02")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "#PWR02")
 					(unit 1)
 				)
@@ -5637,8 +5735,12 @@
 			(uuid "98de9a42-c777-446b-b989-a18e2af30979")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "C4")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "C4")
 					(unit 1)
 				)
@@ -5715,8 +5817,12 @@
 			(uuid "33718af6-c08b-4243-b3ba-82ebe6518b90")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "#PWR012")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "#PWR012")
 					(unit 1)
 				)
@@ -5734,8 +5840,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3bea44a7-32a0-48c0-8c39-c17a19c9ad3f")
-		(property "Reference" "C7"
-			(at 57.15 128.27 0)
+		(property "Reference" "C6"
+			(at 55.88 125.095 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5745,7 +5851,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 59.69 132.08 0)
+			(at 60.96 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5794,9 +5900,13 @@
 			(uuid "1293f8d0-6ff6-461d-bf36-274491cf5db4")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
-					(reference "C7")
+					(reference "C6")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -5872,8 +5982,12 @@
 			(uuid "174e1344-6b1b-4207-800e-0691e8a3d1fc")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "#PWR09")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "#PWR09")
 					(unit 1)
 				)
@@ -5914,7 +6028,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A-1_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 142.24 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5957,8 +6071,12 @@
 			(uuid "36a81a48-df82-482c-b6c6-4b7512ef4193")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "J1")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "J1")
 					(unit 1)
 				)
@@ -5976,8 +6094,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "534800fb-bd48-491f-a551-76d8c647836c")
-		(property "Reference" "C9"
-			(at 58.42 140.335 0)
+		(property "Reference" "C7"
+			(at 55.88 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5987,7 +6105,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 59.69 142.875 0)
+			(at 60.96 141.605 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6036,9 +6154,13 @@
 			(uuid "eca0eae9-3f51-413f-9b1a-8ae73f2a6aae")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
-					(reference "C9")
+					(reference "C7")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -6116,8 +6238,12 @@
 			(uuid "78844b44-e795-4917-9cd9-dc8df1243b5b")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "D1")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "D1")
 					(unit 1)
 				)
@@ -6194,8 +6320,12 @@
 			(uuid "292bce7e-bf86-4e64-a6ec-73f9b0f7ccdc")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "#PWR010")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "#PWR010")
 					(unit 1)
 				)
@@ -6280,8 +6410,12 @@
 			(uuid "00a3f57a-65c6-4f5c-8ec1-aa7f794f3d18")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "U3")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "U3")
 					(unit 1)
 				)
@@ -6366,8 +6500,12 @@
 			(uuid "ccc3f540-cf7e-401b-ac16-6f042e6c58f7")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "J7")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "J7")
 					(unit 1)
 				)
@@ -6449,8 +6587,12 @@
 			(uuid "434ec694-09f2-46e1-ad9b-519da8fa1047")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "J5")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "J5")
 					(unit 1)
 				)
@@ -6530,8 +6672,12 @@
 			(uuid "f3c4ae01-32f6-4e3c-89d9-6265942a0922")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "C5")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "C5")
 					(unit 1)
 				)
@@ -6539,8 +6685,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 40.64 172.72 180)
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 40.64 170.18 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6550,17 +6696,6 @@
 		(dnp no)
 		(uuid "80e46b90-66e3-4f31-b8e1-06b759f3b17c")
 		(property "Reference" "J10"
-			(at 38.1 173.9901 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "To RTC"
 			(at 38.1 171.4501 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6571,8 +6706,19 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S4B-XH-A-1_1x04_P2.50mm_Horizontal"
-			(at 40.64 172.72 0)
+		(property "Value" "To RTC"
+			(at 38.1 168.9101 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical"
+			(at 40.64 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6583,7 +6729,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 172.72 0)
+			(at 40.64 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6593,8 +6739,8 @@
 				)
 			)
 		)
-		(property "Description" "RTC DS3231"
-			(at 40.64 172.72 0)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 40.64 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6616,9 +6762,16 @@
 		(pin "4"
 			(uuid "4000839f-bde7-4f76-8c3c-e949fdbf37aa")
 		)
+		(pin "5"
+			(uuid "95f7f3c4-2030-4abe-a543-fab00345aade")
+		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "J10")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "J10")
 					(unit 1)
 				)
@@ -6658,7 +6811,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A-1_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 40.64 139.065 0)
 			(hide yes)
 			(show_name no)
@@ -6701,8 +6854,12 @@
 			(uuid "b766e2bb-36b3-4d37-8adc-4aab4b2131b3")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "J9")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "J9")
 					(unit 1)
 				)
@@ -6781,8 +6938,12 @@
 			(uuid "d1e995e9-59f6-42e0-be39-5bd8a11d7cb5")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "FB1")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "FB1")
 					(unit 1)
 				)
@@ -6823,7 +6984,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A-1_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 142.24 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6866,8 +7027,12 @@
 			(uuid "fd9887fc-0909-46ce-8ac1-c5f9939c6b2f")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "J2")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "J2")
 					(unit 1)
 				)
@@ -6969,8 +7134,12 @@
 			(uuid "f2d53edf-0899-416f-82f4-94354e7f5b9a")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "D2")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "D2")
 					(unit 1)
 				)
@@ -7052,8 +7221,12 @@
 			(uuid "933f88cf-a3a5-4289-ba7f-8af4cfc6c06b")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "J3")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "J3")
 					(unit 1)
 				)
@@ -7130,8 +7303,12 @@
 			(uuid "24e2c543-b291-4d86-af3b-f3e1f80f17f4")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "#PWR08")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "#PWR08")
 					(unit 1)
 				)
@@ -7171,7 +7348,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S2B-XH-A-1_1x02_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 236.982 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -7211,8 +7388,12 @@
 			(uuid "6f1dd845-8c2f-4246-9cf3-1871a09a0093")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "J6")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "J6")
 					(unit 1)
 				)
@@ -7221,7 +7402,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 145.796 126.746 0)
+		(at 146.05 102.235 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7231,7 +7412,7 @@
 		(dnp no)
 		(uuid "b9279d0b-b750-47c7-8379-d34736132fdf")
 		(property "Reference" "#PWR03"
-			(at 145.796 130.556 0)
+			(at 146.05 106.045 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7242,7 +7423,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 148.844 126.746 0)
+			(at 149.098 102.235 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7252,7 +7433,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 145.796 126.746 0)
+			(at 146.05 102.235 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7263,7 +7444,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 145.796 126.746 0)
+			(at 146.05 102.235 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7274,7 +7455,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 145.796 126.746 0)
+			(at 146.05 102.235 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7288,8 +7469,12 @@
 			(uuid "270988f8-1133-45b5-92ed-5f570e3c35cd")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "#PWR03")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "#PWR03")
 					(unit 1)
 				)
@@ -7374,8 +7559,12 @@
 			(uuid "6a0db9f9-f06c-4729-ac1e-dca553ab32d6")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "U2")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "U2")
 					(unit 1)
 				)
@@ -7452,8 +7641,12 @@
 			(uuid "6e0454db-2363-4419-9580-99703601ff94")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "#PWR011")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "#PWR011")
 					(unit 1)
 				)
@@ -7534,8 +7727,12 @@
 			(uuid "af22e493-aabd-40ae-8f55-cdfdd59b2e1f")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "R1")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "R1")
 					(unit 1)
 				)
@@ -7544,7 +7741,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 47.625 119.38 0)
+		(at 47.625 102.235 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7554,7 +7751,7 @@
 		(dnp no)
 		(uuid "d3d8562f-8aa5-497c-97cc-2f3473620e86")
 		(property "Reference" "#PWR04"
-			(at 47.625 123.19 0)
+			(at 47.625 106.045 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7565,7 +7762,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 50.673 119.38 0)
+			(at 50.673 102.235 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7575,7 +7772,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 47.625 119.38 0)
+			(at 47.625 102.235 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7586,7 +7783,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 47.625 119.38 0)
+			(at 47.625 102.235 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7597,7 +7794,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 47.625 119.38 0)
+			(at 47.625 102.235 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7611,8 +7808,12 @@
 			(uuid "ae65af14-da97-4983-add6-4fe6822a558a")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "#PWR04")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "#PWR04")
 					(unit 1)
 				)
@@ -7652,7 +7853,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A-1_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 40.64 127 0)
 			(hide yes)
 			(show_name no)
@@ -7695,8 +7896,12 @@
 			(uuid "2430012a-2a57-4769-8c9f-55e21bb7a343")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "J8")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "J8")
 					(unit 1)
 				)
@@ -7866,8 +8071,12 @@
 			(uuid "c251c950-6f3d-43b8-9083-74cd64224abd")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "PS1")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "PS1")
 					(unit 1)
 				)
@@ -7944,8 +8153,12 @@
 			(uuid "02ed77a1-2845-40e5-bb21-0e5e5b52b39f")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "#PWR013")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "#PWR013")
 					(unit 1)
 				)
@@ -8026,8 +8239,12 @@
 			(uuid "b6419535-82e0-4a9d-ac56-f8e9d472c1bc")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "C1")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "C1")
 					(unit 1)
 				)
@@ -8104,8 +8321,12 @@
 			(uuid "deaf567d-4b89-4a8c-9039-95822d86f307")
 		)
 		(instances
-			(project "Q970_cpu"
+			(project "Q970"
 				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b"
+					(reference "#PWR06")
+					(unit 1)
+				)
+				(path "/da985398-292d-4d7a-88da-1bbb7aaf1e6b/2a8cce5a-a238-421b-83c2-4d9371d8f522"
 					(reference "#PWR06")
 					(unit 1)
 				)
@@ -8117,5 +8338,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )
